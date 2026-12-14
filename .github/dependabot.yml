@@ -4,11 +4,11 @@ updates:
   - package-ecosystem: nuget
     directory: "/"
     schedule:
-      interval: weekly
+      interval: monthly
     groups:
       dotnet-servicing:
         patterns: ["System.*", "Microsoft.NET.Test.Sdk"]
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
-      interval: weekly
+      interval: monthly
