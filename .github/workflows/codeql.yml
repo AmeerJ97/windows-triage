@@ -26,4 +26,4 @@ jobs:
         run: |
           dotnet restore --locked-mode
           dotnet build WindowsTriage.sln --configuration Release --no-restore
-      - uses: github/codeql-action/analyze@fddeee1a7ece751b577e409a89057319e3172939  # v4
+      - uses: github/codeql-action/analyze@6530cf330144226370f985059ecc05a27c93ec2c  # v4
